@@ -259,71 +259,7 @@ Your solution must:
 
 ---
 
-## 🎯 Topics You're Testing
 
-| Topic | What We're Assessing |
-|-------|----------------------|
-| **Array Methods** | Can they use `filter()`, `sort()`, `reduce()`? |
-| **Object Iteration** | Can they loop through objects to build breakdown? |
-| **Sorting Logic** | Do they understand date comparison and reverse order? |
-| **Conditionals** | Can they handle optional parameters correctly? |
-| **Reduce Pattern** | Can they aggregate data into summaries? |
-| **Function Design** | Is the function readable, organized, reusable? |
-| **Edge Cases** | Did they think about empty data, missing filters? |
-
----
-
-## 💡 Hints (If Needed)
-
-**Hint 1:** Think about the order of operations:
-1. Filter the array (use `.filter()`)
-2. Sort the filtered array (use `.sort()`)
-3. Calculate summary (use `.reduce()` or loops)
-
-**Hint 2:** For date sorting, remember that string dates in "YYYY-MM-DD" format can be compared directly (e.g., `"2024-01-20" > "2024-01-15"` is `true`).
-
-**Hint 3:** The `categoryBreakdown` can be built by reducing the filtered array into an object where keys are categories and values are amounts.
-
-**Hint 4:** Optional filters mean you need to build the filter logic carefully. Don't filter by a property if it's not provided in the filters object.
-
----
-
-## 🚀 Extension Questions (For Discussion After)
-
-Once they complete the base task, ask:
-
-1. **"What if we wanted to filter by a date range instead of just category/status?"**
-   - Teaches them about extending functions with new parameters
-
-2. **"How would you paginate the results? (e.g., show 5 per page)"**
-   - Teaches them about practical UI patterns
-
-3. **"What if someone passes an invalid category (one that doesn't exist)?"**
-   - Teaches them about defensive programming and validation
-
-4. **"How would you optimize this if `expenses` had 1 million records?"**
-   - Teaches them about performance (early return, indexing, etc.)
-
-5. **"Can you refactor this to use a more functional approach (chaining methods)?"**
-   - Teaches them about code style and readability
-
----
-
-## 📝 Evaluation Notes (For You)
-
-**What to look for:**
-
-| Good Signs ✅ | Red Flags 🚩 |
-|---|---|
-| Uses `.filter()` and `.sort()` appropriately | Uses nested `for` loops instead of array methods |
-| Handles optional filters correctly | Assumes all filters are always provided |
-| `categoryBreakdown` only includes filtered categories | Includes categories with 0 amount |
-| Code is readable with clear variable names | Cryptic variable names (x, y, tmp, etc.) |
-| Correctly sorts by date descending | Forgets sorting or sorts ascending |
-| Handles empty results gracefully | Crashes or returns undefined on edge cases |
-| Function is self-contained, no global state | Modifies input arrays or relies on external state |
-
----
 
 ## 🎬 Timing Guide
 
@@ -333,12 +269,3 @@ Once they complete the base task, ask:
 - **After:** Discuss approach and explore extensions
 
 ---
-
-## 📚 JavaScript Concepts Used
-
-- Array methods: `filter()`, `sort()`, `reduce()`
-- Object operations: Creating, iterating, accessing keys
-- String comparison (for date sorting)
-- Function parameters and default values
-- Control flow (if/else for optional filters)
-- ES6+ features: Arrow functions (optional), object shorthand (optional)
