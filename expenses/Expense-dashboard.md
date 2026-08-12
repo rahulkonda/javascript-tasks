@@ -2,7 +2,6 @@
 
 **Duration:** 20 minutes  
 **Level:** Post HTML/JS/CSS fundamentals  
-**Topic Coverage:** Array methods, object operations, functional programming, data processing  
 **Difficulty:** Medium
 
 ---
